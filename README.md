@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Mockup Caffe ☕️
 
-## Getting Started
+Welcome to **Mockup Caffe**, a premium, cinematic web-app built for a high-end coffee shop experience. The application acts as a digital storefront empowering users to browse artisanal coffee menus, secure table bookings, order roasts for pickup, swap community recommendations, and contact corporate headquarters.
 
-First, run the development server:
+It also features a comprehensive **dual-role authentication layer**, serving distinct frontend dashboard experiences depending on whether a user registers as a standard **Customer** or an **Admin**.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## ✨ Key Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Cinematic Scroll Sequences:** The hero landing page utilizes native Framer Motion transforms and additive alpha-composite blending to bind a sequence of high-res image frames accurately to a user's scrolling velocity. This produces a perfectly fluid 60FPS video-like scrubbing intro without any browser lag!
+- **Dual Role System:** Register a standalone user and dynamically choose the role of Customer or Administrator natively in the app.
+- **Admin Dashboard & Queueing:** Securely log in as an Admin to manage an optimistic UI queue of incoming customer orders, updating their statuses globally (Pending → Processing → Ready) with instant visual feedback. 
+- **Customer Profiles:** Users maintain dedicated profile terminals to review customized localized data alongside live-listening states tracking their specific orders locally.
+- **Rich Interactive Design:** Designed exclusively leveraging modern Tailwind CSS utility practices featuring responsive micro-animations, glassmorphism layers, deep drop shadows, and abstract blob overlays dynamically wrapped within Next.js.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠 Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+* **Core:** Next.js (App Router), React
+* **Language:** TypeScript
+* **Styling:** Tailwind CSS 
+* **Animations:** Framer Motion (`useScroll`, `useTransform`)
+* **Assets/Icons:** Lucide React
 
-## Learn More
+## 🚀 Running Locally
 
-To learn more about Next.js, take a look at the following resources:
+To run the application natively in your environment:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Clone or download the repository to your machine.
+2. Install the necessary Node packages:
+   ```bash
+   npm install
+   ```
+3. Start the continuous development server natively:
+   ```bash
+   npm run dev
+   ```
+4. Check out the application running flawlessly on your browser by visiting: **`http://localhost:3000`**
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+*Built with ❤️ utilizing Advanced React Architectures.*
